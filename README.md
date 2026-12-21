@@ -40,6 +40,7 @@ jobs:
 | `token` | yes | — | Repo-scoped API token with the `publish` capability. Store as a secret. |
 | `files` | yes | — | Glob of `.deb` files (e.g. `dist/*.deb`). Matches every arch you built. |
 | `base-url` | no | `https://paclite.dev` | Override for self-hosted / staging. |
+| `rebuild` | no | `false` | Set `true` to ask Paclite to rebuild the apt index after uploading. Publishing already rebuilds the index, so this is a belt-and-braces option for release pipelines. Since v1.1.0. |
 
 ## Behaviour
 
